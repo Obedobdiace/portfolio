@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/font-awesome/css/font-awesome.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <link rel="stylesheet" href="/css/main.css">
+        <title>Portfolio The gestue</title>
+  </head>
+ <body>
+    <header>
+        <a href="/index.html" class="logo">Portfolio</a>
+        <ul class="nav">
+            <li>
+                <a href="/index.html"><i class="fa fa-home" aria-hidden="true"></i></a>
+            </li>
+            <li><a href="/js/experience.html">Expérience</a></li>
+            <li><a href="/js/contact.html">Contact</a></li>
+            <li><a href="/js/apropos.html">A propos</a></li>
+        </ul>
+        <div class="search">
+            <input type="text" placeholder="Rechercher ici">
+            <i class="fa fa-search" aria-hidden="true"></i> 
+        </div>
+    </header>
+    <div class="banner" id="home">
+        <div class="content bg-65">
+            <img src="/images/the-65-title.png" 
+            alt="" 
+            class="movie-title"
+            >
+            <h4>
+                <span>MOTION</span><span><i>GRAPHISME</i></span><span>MARKETING</span>
+            </h4>
+            <p>
+                Le design, c'est la traduction. Entre ce qu'on ressent et ce que les autres voient. 
+                Entre une intention et une identité. Entre le vide et la signification.
+            </p>
+            <div class="button">
+                <a href="/js/contact.html"><i class="fa fa-user-circle-o" aria-hidden="true"></i>Contactez Nous</i></a>
+                <a href="/js/contact.html"><i class="fa fa-calendar" aria-hidden="true"></i>Reserver ici</a>
+            </div>
+        </div>
+         <div class="content the-covenant">
+            <img src="/images/the-covenant-title.png" 
+            alt="" 
+            class="movie-title"
+            >
+            <h4>
+                <span>IMAGINER</span><span><i>ESSAYER</i></span><span>CREER</span></span>
+            </h4>
+            <p>
+               Une vidéo bien faite ne s'explique pas. Elle se ressent. 
+               Elle entre dans le corps avant d'atteindre la tête.
+            </p>
+            <div class="button">
+                <a href="/js/contact.html"><i class="fa fa-user-circle-o" aria-hidden="true"></i>Contactez Nous</i></a>
+                <a href="/js/contact.html"><i class="fa fa-calendar" aria-hidden="true"></i>Reserver ici</a>
+            </div>
+        </div>
+         <div class="content the-little-mermaid active">
+            <img src="/images/the-little-mermaid-title.png" 
+            alt="" 
+            class="movie-title"
+            >
+            <h4>
+                <span>YOUNG</span><span><i>CEO</i></span><span>CREATEUR</span></span>
+            </h4>
+            <p>
+                « Je ne fais pas de l'art pour remplir un portfolio. 
+                Je crée parce que c'est la seule façon honnête que 
+                j'ai de dire qui je suis — et d'aider les autres à dire qui ils sont. »
+            </p>
+            <div class="button">
+                <a href="/js/contact.html"><i class="fa fa-user-circle-o" aria-hidden="true"></i>Contactez Nous</i></a>
+                <a href="/js/contact.html"><i class="fa fa-calendar" aria-hidden="true"></i>Reserver ici</a>
+            </div>
+        </div>
+         <div class="content the-black-demon">
+            <img src="/images/the-black-demon-title.png" 
+            alt="" 
+            class="movie-title"
+            >
+            <h4>
+                <span>IDEE</span><span><i>DEVELOPPEMENT</i></span><span>PRODUCTION</span>
+            </h4>
+            <p>
+                Coder, ce n'est pas écrire des instructions pour une machine. 
+                C'est construire des espaces où les idées prennent forme 
+                des expériences que les utilisateurs habitent.
+            </p>
+            <div class="button">
+                <a href="/js/contact.html"><i class="fa fa-user-circle-o" aria-hidden="true"></i>Contactez Nous</i></a>
+                <a href="/js/contact.html"><i class="fa fa-calendar" aria-hidden="true"></i>Reserver ici</a>
+            </div>
+        </div>
+         <div class="content the-tank">
+            <img src="/images/the-tank-title.png" 
+            alt="" 
+            class="movie-title"
+            >
+            <h4>
+                <span>LUMIERE</span><span><i>INSTANT</i></span><span>MEMOIRE</span></span>
+            </h4>
+            <p>
+                La photographie, c'est l'art de choisir. Choisir le moment. Choisir la lumière. 
+                Choisir ce qu'on laisse dans le cadre et ce qu'on en chasse.
+                « Une bonne photo, c'est celle qu'on regarde deux fois. La première par curiosité. 
+                La deuxième parce qu'on ne peut pas s'en empêcher. »
+            </p>
+            <div class="button">
+                <a href="/js/contact.html"><i class="fa fa-user-circle-o" aria-hidden="true"></i>Contactez Nous</i></a>
+                <a href="/js/contact.html"><i class="fa fa-calendar" aria-hidden="true"></i>Reserver ici</a>
+            </div>
+        </div>
+        <div class="carousel-box">
+            <div class="carousel">
+                <div class="carousel-item" onclick="changeBg('bg-little-mermaid.jpg', 'the-little-mermaid');">
+                    <img src="/images/the-little-mermaid.jpeg" alt="">
+                </div>
+                <div class="carousel-item" onclick="changeBg('bg-65.jpeg', 'bg-65');">
+                    <img src="/images/65.jpg" alt="">
+                </div>
+                <div class="carousel-item" onclick="changeBg('bg-the-covenant.jpeg', 'the-covenant');">
+                    <img src="/images/the-covenant.jpg" alt="">
+                </div>
+                <div class="carousel-item" onclick="changeBg('bg-the-black-demon.jpeg', 'the-black-demon');">
+                    <img src="/images/the-black-demon.jpg" alt="">
+                </div>
+                <div class="carousel-item" onclick="changeBg('bg-the-tank.jpeg', 'the-tank');">
+                    <img src="/images/the-tank.jpeg" alt="">
+                </div>
+            </div>
+        </div>
+          
+        <a href="#" class="play" onclick="toggleVideo();"
+        ><i class="fa fa-play-circle" aria-hidden="true"></i>Regarder l’extrait</a>
+        <ul class="sci">
+            <li><a href="https://www.facebook.com/profile.php?id=100063537147209"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.instagram.com/la_gestue?igsh=MWF3MDd0dWxhM2ZjaQ%3D%3D"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="https://wa.me/243895283546"><i class="fa fa-whatsapp" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.behance.net/franciskasongo"><i class="fa fa-behance" aria-hidden="true"></i></a></li>
+        </ul>
+    </div>
+    <div class="trailer">
+        <video src="/assets/obed.mp4" 
+            muted
+            controls="true"
+            autoplay="true"
+        ></video>
+        <img src="/images/close.png" 
+        alt="" 
+        class="close"
+        onclick="toggleVideo();">
+    </div>
+
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="/js/script.js"></script>
+    <script>
+     $(document).ready(function(){
+       $('.carousel').carousel();
+     });
+    </script>
+ </body>
+</html> 

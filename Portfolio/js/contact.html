@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/font-awesome/css/font-awesome.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <link rel="stylesheet" href="/css/main.css">
+        <title>Contact - Portfolio The gestue</title>
+  </head>
+ <body>
+    <header>
+        <a href="/index.html" class="logo">Portfolio</a>
+        <ul class="nav">
+            <li>
+                <a href="/index.html"><i class="fa fa-home" aria-hidden="true"></i></a>
+            </li>
+            <li><a href="experience.html">Expérience</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="apropos.html">A propos</a></li>
+        </ul>
+        <div class="search">
+            <input type="text" placeholder="Rechercher ici">
+            <i class="fa fa-search" aria-hidden="true"></i> 
+        </div>
+    </header>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Restons en contact</h3>
+                    <p>Je suis toujours intéressé par de nouveaux projets et collaborations. N'hésitez pas à me contacter !</p>
+                    <div class="contact-details">
+                        <p><i class="fa fa-envelope"></i> thegestue@gmail.com</p>
+                        <p><i class="fa fa-phone"></i> +243 973 005 290</p>
+                        <p><i class="fa fa-map-marker"></i> RDC, Lubumbashi</p>
+                        <p><i class="fa fa-whatsapp"></i> +243 895 283 546</p>
+                    </div>
+                   
+                    <div class="qr-section">
+                        <h4>Scanner pour WhatsApp</h4>
+                        <div class="qr-code">
+                            <img src="/images/qrcode.png" alt="QR Code WhatsApp" />
+                            <p>Scannez pour me contacter directement</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-row">
+                            <input type="text" placeholder="Nom complet" required>
+                            <input type="text" placeholder="Entreprise/Organisation">
+                        </div>
+                        <div class="form-row">
+                            <input type="email" placeholder="Email professionnel" required>
+                            <input type="tel" placeholder="Téléphone" pattern="[0-9]{10,15}">
+                        </div>
+                        <select required>
+                            <option value="" disabled selected>Type de projet</option>
+                            <option value="motion">Motion Design</option>
+                            <option value="graphisme">Graphisme</option>
+                            <option value="web">Programmeur</option>
+                            <option value="marketing">Marketing Digital</option>
+                            <option value="photo">Photographie</option>
+                            <option value="video">Vidéo</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                        <input type="text" placeholder="Budget estimé (optionnel)">
+                        <textarea placeholder="Décrivez votre projet en détail..." rows="6" required></textarea>
+                        <div class="form-row">
+                            <input type="date" placeholder="Date de livraison souhaitée">
+                            <select>
+                                <option value="" disabled selected>Comment m'avez-vous connu ?</option>
+                                <option value="recommandation">Recommandation</option>
+                                <option value="reseaux">Réseaux sociaux</option>
+                                <option value="google">Google/Recherche</option>
+                                <option value="portfolio">Portfolio</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-checkbox">
+                            <label>
+                                <input type="checkbox" required>
+                                <span>J'accepte la politique de confidentialité</span>
+                            </label>
+                        </div>
+                        <button type="submit">Envoyer la demande</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script>
+     $(document).ready(function(){
+       $('select').formSelect();
+     });
+    </script>
+ </body>
+</html>
